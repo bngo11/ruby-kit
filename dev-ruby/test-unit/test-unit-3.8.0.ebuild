@@ -10,7 +10,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="test-unit"
 HOMEPAGE="https://github.com/test-unit/test-unit"
-SRC_URI="https://github.com/test-unit/test-unit/tarball/a47b95d5305a65297325ea582c74e8110d1e3feb -> test-unit-3.7.9-a47b95d.tar.gz"
+SRC_URI="https://github.com/test-unit/test-unit/tarball/91ce43cc67a346610fc4963436f82d4423242c94 -> test-unit-3.8.0-91ce43c.tar.gz"
 
 KEYWORDS="*"
 LICENSE="|| ( Ruby GPL-2 ) PSF-2"
