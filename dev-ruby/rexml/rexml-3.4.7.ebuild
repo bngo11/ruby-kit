@@ -11,7 +11,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="REXML is an XML toolkit for Ruby"
 HOMEPAGE="https://github.com/ruby/rexml"
-SRC_URI="https://github.com/ruby/rexml/tarball/b7201c24bf5eaef6d5d22b39e4824787921a268a -> rexml-3.4.5-b7201c2.tar.gz"
+SRC_URI="https://github.com/ruby/rexml/tarball/91e53ac3ec4189d0737665eebaf742bf54eb5421 -> rexml-3.4.7-91e53ac.tar.gz"
 
 KEYWORDS="*"
 LICENSE="BSD-2"

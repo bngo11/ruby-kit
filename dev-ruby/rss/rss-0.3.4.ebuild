@@ -10,7 +10,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="RSS reading and writing"
 HOMEPAGE="https://github.com/ruby/rss"
-SRC_URI="https://github.com/ruby/rss/tarball/a59a4643fff3a5c92ec1920a2d7e1a518e582919 -> rss-0.3.3-a59a464.tar.gz"
+SRC_URI="https://github.com/ruby/rss/tarball/7881718228c80313d2a06776eae4a7110eaf2a9b -> rss-0.3.4-7881718.tar.gz"
 
 LICENSE="BSD-2"
 KEYWORDS="*"

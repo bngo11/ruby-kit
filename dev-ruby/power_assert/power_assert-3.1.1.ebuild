@@ -11,7 +11,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="Power Assert for Ruby"
 HOMEPAGE="https://github.com/ruby/power_assert"
-SRC_URI="https://github.com/ruby/power_assert/tarball/067967952b4ddeb3d38ac4ad42abf1ae0d149fcd -> power_assert-3.1.0-0679679.tar.gz"
+SRC_URI="https://github.com/ruby/power_assert/tarball/1642f2306a927e130bae0d4f92c14e8ee1cb047c -> power_assert-3.1.1-1642f23.tar.gz"
 
 KEYWORDS="*"
 LICENSE="|| ( Ruby BSD-2 )"

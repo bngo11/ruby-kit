@@ -8,7 +8,7 @@ inherit ruby-ng prefix
 
 DESCRIPTION="Library packaging and distribution for Ruby."
 HOMEPAGE="https://rubygems.org/ https://github.com/rubygems/rubygems"
-SRC_URI="https://github.com/rubygems/rubygems/tarball/8a4df2cde8d774e6ed469488880733997d75f1f1 -> rubygems-4.1.1-8a4df2c.tar.gz"
+SRC_URI="https://github.com/rubygems/rubygems/tarball/284d03edb4428a490c402c48b382c6e6fe563547 -> rubygems-4.1.2-284d03e.tar.gz"
 
 KEYWORDS="*"
 LICENSE="GPL-2 || ( Ruby MIT )"
