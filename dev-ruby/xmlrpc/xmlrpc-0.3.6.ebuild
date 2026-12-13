@@ -11,7 +11,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="The Ruby standard library package 'xmlrpc'"
 HOMEPAGE="https://github.com/ruby/xmlrpc"
-SRC_URI="https://github.com/ruby/xmlrpc/tarball/e393b05d34e3fc0ad7e860093d911cabefd1e4ad -> xmlrpc-0.3.5-e393b05.tar.gz"
+SRC_URI="https://github.com/ruby/xmlrpc/tarball/cddd8b258f475ae4026325a0eda435c0c4a20702 -> xmlrpc-0.3.6-cddd8b2.tar.gz"
 
 KEYWORDS="*"
 LICENSE="|| ( Ruby-BSD BSD-2 )"

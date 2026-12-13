@@ -12,7 +12,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="A JSON implementation as a Ruby extension"
 HOMEPAGE="https://github.com/flori/json"
-SRC_URI="https://github.com/flori/json/tarball/91f1849426c7ce4594afc6e3eb2cf7fa986a4b64 -> json-3.2.0-91f1849.tar.gz"
+SRC_URI="https://github.com/flori/json/tarball/89ba294b0cfea83c8484d7e6a8b5f2f7b905de90 -> json-3.3.0-89ba294.tar.gz"
 
 KEYWORDS="*"
 LICENSE="Ruby"

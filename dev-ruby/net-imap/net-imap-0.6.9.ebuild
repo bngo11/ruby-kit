@@ -11,7 +11,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="Ruby client api for Internet Message Access Protocol"
 HOMEPAGE="https://github.com/ruby/net-imap"
-SRC_URI="https://github.com/ruby/net-imap/tarball/5932f362dc46ae116c23fbe19d11705cabfa4aa5 -> net-imap-0.6.8-5932f36.tar.gz"
+SRC_URI="https://github.com/ruby/net-imap/tarball/27fb50285a9ed7c816c5819211d69a6ee6d47570 -> net-imap-0.6.9-27fb502.tar.gz"
 
 KEYWORDS="*"
 LICENSE="|| ( Ruby BSD-2 )"

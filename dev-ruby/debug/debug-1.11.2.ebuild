@@ -13,7 +13,7 @@ inherit ruby-fakegem
 
 DESCRIPTION="Debugging functionality for Ruby"
 HOMEPAGE="https://github.com/ruby/debug"
-SRC_URI="https://github.com/ruby/debug/tarball/bad4d38f8330219b62f2b253d59146f5a71fd39a -> debug-1.11.1-bad4d38.tar.gz"
+SRC_URI="https://github.com/ruby/debug/tarball/04820dad163c8c8a506a72405ee82d9ae5a86caa -> debug-1.11.2-04820da.tar.gz"
 
 KEYWORDS="*"
 LICENSE="|| ( Ruby BSD-2 )"
